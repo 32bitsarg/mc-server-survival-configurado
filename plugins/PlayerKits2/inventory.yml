@@ -1,0 +1,56 @@
+inventories:
+  main_inventory:
+    slots: 36
+    title: '#AA00FF&lᴋ#C655FF&lɪ#E3AAFF&lᴛ#FFFFFF&lꜱ'
+    0;1;7;8;9;17;18;26;27;28;34;35:
+      item:
+        id: BLACK_STAINED_GLASS_PANE
+        name: ' '
+        amount: 1
+    '20':
+      type: 'kit: leyenda'
+    '21':
+      type: 'kit: arquero'
+    '22':
+      type: 'kit: constructor'
+    '23':
+      type: 'kit: explorador' 
+    '24':
+      type: 'kit: hechizero' 
+    '11':
+      type: 'kit: aventurero'
+    '15':
+      type: 'kit: emperador'
+    '13':
+      type: 'kit: guardian'
+  preview_inventory:
+    slots: 54
+    title: '#FFD697&lP#FFDCA6&lR#FFE2B5&lE#FFE8C4&lV#FFEDD2&lI#FFF3E1&lS#FFF9F0&lT#FFFFFF&lA'
+    '45':
+      item:
+        id: ARROW
+        name: '#FF0000&lV#FF3333&lO#FF6666&lL#FF9999&lV#FFCCCC&lE#FFFFFF&lR'
+        amount: 1
+      open_inventory: previous
+  buy_requirements_inventory:
+    slots: 27
+    title: '#F0FF00&lR#F2FF1C&lE#F3FF39&lQ#F5FF55&lU#F7FF71&lI#F8FF8E&lS#FAFFAA&lI#FCFFC6&lT#FDFFE3&lO#FFFFFF&lS'
+    '13':
+      item:
+        id: BOOK
+        name: '#F0FF00&lR#F2FF1C&lE#F3FF39&lQ#F5FF55&lU#F7FF71&lI#F8FF8E&lS#FAFFAA&lI#FCFFC6&lT#FDFFE3&lO#FFFFFF&lS'
+        amount: 1
+        lore:
+        - '%kit_requirements_message%'
+    '10':
+      type: buy_no
+      item:
+        id: RED_STAINED_GLASS_PANE
+        name: '#FF0000&lV#FF3333&lO#FF6666&lL#FF9999&lV#FFCCCC&lE#FFFFFF&lR'
+        amount: 1
+    '16':
+      type: buy_yes
+      item:
+        id: GREEN_STAINED_GLASS_PANE
+        name: '#02FF00&lC#2CFF2B&lO#56FF55&lM#81FF80&lP#ABFFAA&lR#D5FFD5&lA#FFFFFF&lR'
+        amount: 1

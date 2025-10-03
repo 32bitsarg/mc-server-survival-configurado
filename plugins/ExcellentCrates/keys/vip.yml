@@ -1,0 +1,8 @@
+Name: '&lVip+'
+Virtual: false
+ItemData:
+  Type: VANILLA
+  Tag:
+    Value: '{count:1,id:"minecraft:trial_key"}'
+    DataVersion: 4440
+ItemStackable: true

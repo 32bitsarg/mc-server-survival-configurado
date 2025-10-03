@@ -1,0 +1,336 @@
+cooldown: 86400
+one_time: false
+auto_armor: true
+permission_required: true
+clear_inventory: false
+save_original_items: true
+display:
+  default:
+    id: iron_sword
+    name: '&fKIT #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&aᴇʟ ᴋɪᴛ ɪɴᴄʟᴜʏᴇ:'
+    - ''
+    - '#05AB79&l● &fEspada #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fCasco #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPeto #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPantalon #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fBotas #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPico #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fHacha #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPala #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fElytras #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fEscudo #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fx2 &7Totem'
+    - '#05AB79&l● &fx128 &7Cohetes'
+    - '#05AB79&l● &fx64 &7Filete asado'
+    - ''
+    - '&a¡ᴄʟɪᴄᴋ ᴘᴀʀᴀ ʀᴇᴄʟᴀᴍᴀʀ!'
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  no_permission:
+    id: iron_sword
+    name: '&fKit #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&aᴇʟ ᴋɪᴛ ɪɴᴄʟᴜʏᴇ:'
+    - ''
+    - '#05AB79&l● &fEspada #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fCasco #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPeto #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPantalon #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fBotas #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPico #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fHacha #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPala #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fElytras #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fEscudo #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fx2 &7Totem'
+    - '#05AB79&l● &fx128 &7Cohetes'
+    - '#05AB79&l● &fx64 &7Filete asado'
+    - ''
+    - '&c¡ᴀᴅǫᴜɪᴇʀᴇ ʀᴀɴɢᴏ ᴘᴀʀᴀ ᴀᴅǫᴜɪʀɪʀ ᴇꜱᴛᴇ ᴋɪᴛ!'
+  cooldown:
+    id: iron_sword
+    name: '&fKit #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&aᴇʟ ᴋɪᴛ ɪɴᴄʟᴜʏᴇ:'
+    - ''
+    - '#05AB79&l● &fEspada #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fCasco #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPeto #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPantalon #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fBotas #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPico #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fHacha #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fPala #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fElytras #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fEscudo #FAFF00&lA#FBF200&lV#FBE400&lE#FCD700&lN#FCCA00&lT#FDBC00&lU#FDAF00&lR#FEA200&lE#FE9400&lR#FF8700&lO'
+    - '#05AB79&l● &fx2 &7Totem'
+    - '#05AB79&l● &fx128 &7Cohetes'
+    - '#05AB79&l● &fx64 &7Filete asado'
+    - ''
+    - '&cᴇꜱᴘᴇʀᴀ ᴘᴀʀᴀ ʀᴇᴄʟᴀᴍᴀʀ: &a%time% ᴅɪᴀꜱ'
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+allow_placeholders_on_original_items: false
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_sword
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴀꜱᴘᴇᴄᴛᴏ ɪɢɴᴇᴏ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ꜰɪʟᴏ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:fire_aspect":4,"minecraft:mending":1,"minecraft:sharpness":4,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Espada
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+      schema_version: 1
+    preview_slot: 11
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_pickaxe
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜰɪᴄɪᴇɴᴄɪᴀ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ꜰᴏʀᴛᴜɴᴀ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:efficiency":4,"minecraft:fortune":4,"minecraft:mending":1,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Pico
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+      schema_version: 1
+    preview_slot: 12
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_helmet
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴘʀᴏᴛᴇᴄᴄɪᴏɴ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜱᴘɪɴᴀꜱ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":4,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Casco
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+        minecraft:trim: '{material:"minecraft:diamond",pattern:"minecraft:snout"}'
+      schema_version: 1
+    preview_slot: 13
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_axe
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜰɪᴄɪᴇɴᴄɪᴀ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ꜰᴏʀᴛᴜɴᴀ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:efficiency":4,"minecraft:fortune":4,"minecraft:mending":1,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Hacha
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+      schema_version: 1
+    preview_slot: 14
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_shovel
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜰɪᴄɪᴇɴᴄɪᴀ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ꜰᴏʀᴛᴜɴᴀ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:efficiency":4,"minecraft:fortune":4,"minecraft:mending":1,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Pala
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+      schema_version: 1
+    preview_slot: 15
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    preview_slot: 20
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:totem_of_undying
+      count: 1
+      schema_version: 1
+    preview_slot: 21
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_chestplate
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴘʀᴏᴛᴇᴄᴄɪᴏɴ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜱᴘɪɴᴀꜱ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":4,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Pechera
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+        minecraft:trim: '{material:"minecraft:diamond",pattern:"minecraft:snout"}'
+      schema_version: 1
+    preview_slot: 22
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:shield
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴘʀᴏᴛᴇᴄᴄɪᴏɴ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Escudo
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+      schema_version: 1
+    preview_slot: 23
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:cooked_beef
+      count: 32
+      schema_version: 1
+    preview_slot: 24
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:enchanted_golden_apple
+      count: 8
+      schema_version: 1
+    preview_slot: 29
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:golden_apple
+      count: 16
+      schema_version: 1
+    preview_slot: 30
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_leggings
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴘʀᴏᴛᴇᴄᴄɪᴏɴ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜱᴘɪɴᴀꜱ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":4,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Pantalon
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+        minecraft:trim: '{material:"minecraft:diamond",pattern:"minecraft:snout"}'
+      schema_version: 1
+    preview_slot: 31
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:golden_carrot
+      count: 32
+      schema_version: 1
+    preview_slot: 32
+  '15':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:ender_pearl
+      count: 16
+      schema_version: 1
+    preview_slot: 33
+  '16':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:experience_bottle
+      count: 16
+      schema_version: 1
+    preview_slot: 39
+  '17':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:iron_boots
+      count: 1
+      components:
+        minecraft:lore: '["",{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"ᴇɴᴄᴀɴᴛᴀᴍɪᴇɴᴛᴏꜱ:",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴘʀᴏᴛᴇᴄᴄɪᴏɴ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ɪʀʀᴏᴍᴘɪʙɪʟɪᴅᴀᴅ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ᴇꜱᴘɪɴᴀꜱ: "},{color:"white",italic:0b,text:"4"}],text:""},{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"➤
+          ",underlined:0b},{color:"gray",italic:0b,text:"ʀᴇᴘᴀʀᴀᴄɪᴏɴ"}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments"]}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:thorns":4,"minecraft:unbreaking":4}'
+        minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Botas
+          ",underlined:0b},{bold:1b,color:"#FAFF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"A",underlined:0b},{bold:1b,color:"#FBF200",italic:0b,obfuscated:0b,strikethrough:0b,text:"V",underlined:0b},{bold:1b,color:"#FBE400",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FCD700",italic:0b,obfuscated:0b,strikethrough:0b,text:"N",underlined:0b},{bold:1b,color:"#FCCA00",italic:0b,obfuscated:0b,strikethrough:0b,text:"T",underlined:0b},{bold:1b,color:"#FDBC00",italic:0b,obfuscated:0b,strikethrough:0b,text:"U",underlined:0b},{bold:1b,color:"#FDAF00",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FEA200",italic:0b,obfuscated:0b,strikethrough:0b,text:"E",underlined:0b},{bold:1b,color:"#FE9400",italic:0b,obfuscated:0b,strikethrough:0b,text:"R",underlined:0b},{bold:1b,color:"#FF8700",italic:0b,obfuscated:0b,strikethrough:0b,text:"O",underlined:0b}],text:""}'
+        minecraft:trim: '{material:"minecraft:diamond",pattern:"minecraft:snout"}'
+      schema_version: 1
+    preview_slot: 40
+  '18':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4440
+      id: minecraft:experience_bottle
+      count: 16
+      schema_version: 1
+    preview_slot: 41
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

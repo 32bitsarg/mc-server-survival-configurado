@@ -1,0 +1,189 @@
+cooldown: 691200
+display:
+  default:
+    id: SHULKER_BOX
+    name: '&f&lKit #FFFFFF&lB#DDDDDD&lA#BBBBBB&lS#999999&lI#777777&lC#555555&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&aɴᴇᴄᴇꜱɪᴛᴀꜱ:'
+    - ''
+    - '&8➤ &a30 &fᴅᴇ xᴘ'
+    - '&8➤ &a$30000 &fᴅᴇ ᴅɪɴᴇʀᴏ'
+    - ''
+    - '&a&nᴄʟɪᴄᴋ ᴘᴀʀᴀ ᴄᴏᴍᴘʀᴀʀ'
+    - ''
+    item_flags:
+    - HIDE_ATTRIBUTES
+  cooldown:
+    id: SHULKER_BOX
+    name: '&f&lKit #FFFFFF&lB#DDDDDD&lA#BBBBBB&lS#999999&lI#777777&lC#555555&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&7Tiempo para volver a comprar 2 dias'
+    - 'Click para reclamar'
+    - ''
+    item_flags:
+    - HIDE_ATTRIBUTES
+requirements:
+  one_time_requirements: false
+  price: 30000
+  message:
+  - '&fNecesitas $30000'
+  extra_requirements:
+  - "%player_level% >= 30"
+one_time: false
+auto_armor: true
+permission_required: false
+clear_inventory: false
+save_original_items: true
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:fire_aspect: 2
+          minecraft:mending: 1
+          minecraft:sharpness: 4
+          minecraft:unbreaking: 3
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:efficiency: 4
+          minecraft:fortune: 3
+          minecraft:mending: 1
+          minecraft:unbreaking: 3
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:efficiency: 4
+          minecraft:fortune: 3
+          minecraft:mending: 1
+          minecraft:sharpness: 4
+          minecraft:unbreaking: 3
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:efficiency: 4
+          minecraft:fortune: 3
+          minecraft:mending: 1
+          minecraft:unbreaking: 3
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: EXPERIENCE_BOTTLE
+      amount: 8
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 8
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: GOLDEN_CARROT
+      amount: 8
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: GOLDEN_APPLE
+      amount: 8
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: SHIELD
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 4
+          minecraft:unbreaking: 3
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 4
+          minecraft:unbreaking: 3
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 4
+          minecraft:unbreaking: 3
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 4
+          minecraft:unbreaking: 3
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: IRON_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 4
+          minecraft:unbreaking: 3
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

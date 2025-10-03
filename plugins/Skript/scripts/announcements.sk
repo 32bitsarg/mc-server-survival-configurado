@@ -1,0 +1,27 @@
+options:
+    logo: &7[&dᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛꜱ&7]»
+
+command /announce [<text>] [<text>]:
+    trigger:
+        if arg-1 is not set:
+            send "{@logo} &cᴘʟᴇᴀꜱᴇ ꜱᴘᴇᴄɪꜰʏ ᴛʜᴇ ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ ᴛʏᴘᴇ (ᴀᴄᴛɪᴏɴʙᴀʀ, ᴛɪᴛʟᴇ, ᴄʜᴀᴛ)!" to player
+            stop
+
+        if arg-2 is not set:
+            send "{@logo} &cᴘʟᴇᴀꜱᴇ ꜱᴘᴇᴄɪꜰʏ ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ!" to player
+            stop
+
+        set {_type} to arg-1
+        set {_message} to arg-2
+
+        if {_type} is "actionbar":
+            loop all players:
+                send action bar "&d&lANNOUNCEMENT: &f%{_message}%" to loop-player
+        else if {_type} is "title":
+            loop all players:
+                send title "&d&lANNOUNCEMENT!" to loop-player
+                send subtitle "&f%{_message}%" to loop-player
+        else if {_type} is "chat":
+            broadcast "{@logo} &d%{_message}%"
+        else:
+            send "{@logo} &cɪɴᴠᴀʟɪᴅ ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ ᴛʏᴘᴇ! ᴜꜱᴇ: ᴀᴄᴛɪᴏɴʙᴀʀ, ᴛɪᴛʟᴇ, ᴏʀ ᴄʜᴀᴛ." to player

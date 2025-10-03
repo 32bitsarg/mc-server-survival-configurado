@@ -1,0 +1,241 @@
+cooldown: 691200
+one_time: false
+auto_armor: false
+permission_required: true
+clear_inventory: false
+save_original_items: true
+display:
+  default:
+    id: DIAMOND_AXE
+    name: '&f&l● KIT &x&0&8&F&B&4&B&lC&x&2&1&F&B&5&D&lO&x&3&9&F&C&6&F&lN&x&5&2&F&C&8&1&lS&x&6&B&F&D&9&3&lT&x&8&4&F&D&A&5&lR&x&9&C&F&D&B&7&lU&x&B&5&F&E&C&9&lC&x&C&E&F&E&D&B&lT&x&E&6&F&F&E&D&lO&x&F&F&F&F&F&F&lR'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  no_permission:
+    id: DIAMOND_AXE
+    name: '&f&l● &x&0&8&F&B&4&B&lC&x&2&1&F&B&5&D&lO&x&3&9&F&C&6&F&lN&x&5&2&F&C&8&1&lS&x&6&B&F&D&9&3&lT&x&8&4&F&D&A&5&lR&x&9&C&F&D&B&7&lU&x&B&5&F&E&C&9&lC&x&C&E&F&E&D&B&lT&x&E&6&F&F&E&D&lO&x&F&F&F&F&F&F&lR'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: COOKED_BEEF
+      amount: 64
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_HOE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Azada ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08FB4B"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#21FB5D"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#39FC6F"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#52FC81"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6BFD93"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#84FDA5"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9CFDB7"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#B5FEC9"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CEFEDB"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E6FFED"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 5
+          minecraft:unbreaking: 5
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Pala ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08FB4B"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#21FB5D"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#39FC6F"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#52FC81"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6BFD93"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#84FDA5"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9CFDB7"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#B5FEC9"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CEFEDB"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E6FFED"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 5
+          minecraft:unbreaking: 5
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Pico ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08FB4B"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#21FB5D"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#39FC6F"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#52FC81"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6BFD93"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#84FDA5"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9CFDB7"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#B5FEC9"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CEFEDB"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E6FFED"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 5
+          minecraft:unbreaking: 5
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Hacha ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08FB4B"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#21FB5D"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#39FC6F"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#52FC81"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6BFD93"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#84FDA5"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9CFDB7"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#B5FEC9"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CEFEDB"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E6FFED"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 5
+          minecraft:unbreaking: 5
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: OAK_LEAVES
+      amount: 64
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: OAK_LOG
+      amount: 64
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: OAK_LOG
+      amount: 64
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: OAK_LOG
+      amount: 64
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SAND
+      amount: 64
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SAND
+      amount: 64
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SAND
+      amount: 64
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STONE_BRICKS
+      amount: 64
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STONE_BRICKS
+      amount: 64
+  '15':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STONE_BRICKS
+      amount: 64
+  '16':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STONE
+      amount: 64
+  '17':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: PALE_OAK_LOG
+      amount: 64
+  '18':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STONE
+      amount: 64
+  '19':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STONE
+      amount: 64
+  '20':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: PALE_OAK_LOG
+      amount: 64
+  '21':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: PALE_OAK_LOG
+      amount: 64
+  '22':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: OAK_LEAVES
+      amount: 64
+  '23':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: OAK_LEAVES
+      amount: 64
+  '24':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: CHERRY_LOG
+      amount: 64
+  '25':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: CHERRY_LOG
+      amount: 64
+  '26':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: CHERRY_LOG
+      amount: 64
+  '27':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 64
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

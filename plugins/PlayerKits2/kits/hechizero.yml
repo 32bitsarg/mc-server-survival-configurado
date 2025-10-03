@@ -1,0 +1,63 @@
+cooldown: 1382400
+one_time: false
+auto_armor: false
+permission_required: true
+clear_inventory: false
+save_original_items: true
+display:
+  default:
+    id: BREWING_STAND
+    name: '&f&l● KIT &x&B&4&0&8&F&B&lH&x&B&D&2&7&F&C&lE&x&C&7&4&6&F&C&lC&x&D&0&6&5&F&D&lH&x&D&A&8&4&F&D&lI&x&E&3&A&2&F&E&lZ&x&E&C&C&1&F&E&lE&x&F&6&E&0&F&F&lR&x&F&F&F&F&F&F&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  no_permission:
+    id: BREWING_STAND
+    name: '&f&l● KIT &x&B&4&0&8&F&B&lH&x&B&D&2&7&F&C&lE&x&C&7&4&6&F&C&lC&x&D&0&6&5&F&D&lH&x&D&A&8&4&F&D&lI&x&E&3&A&2&F&E&lZ&x&E&C&C&1&F&E&lE&x&F&6&E&0&F&F&lR&x&F&F&F&F&F&F&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: BLACK_SHULKER_BOX
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"Kit ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#B408FB"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#BD27FC"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C746FC"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#D065FD"},{"text":"I","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#DA84FD"},{"text":"Z","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E3A2FE"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#ECC1FE"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#F6E0FF"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        internal: H4sIAAAAAAAA/83UW1KDMBSA4dNCK423arUUO7qDbqCbYWIMkBESJjnquHvD+MAAvkYOT4QE+IbLzwAYpK+1Ee8nqVHh90mYpjXaD9wGdo3SUlhe4FkYjdyPLAOAYwSxqw36XX9+rFA2CSzVG2z7E1qDyugIVsJ86G7lggHrL84gG6/Nu3t0cwmsf4/AsV9TG13mWpUV5p/KdZN+6x2LoI79yFFL3ipdDgnLoISXEaFQVuZWOuWQayGHlCgo5TCiuC9VoJbODRHxfyEc2o5RSV5PXsqKAmIdFPE8QVhZSv+rcpz8JhdBJen4w0ArdYnV0JAENWSTp/G3YkMkXGz+cF3SCdcVhXBdU2jGDQXELZlwbQmE645EuO6JhGs3f7ge6ITrkUK49hSakVJAHMiEKyMQrqcZwwXwA0cHA75lDgAA
+        blockMaterial: BLACK_SHULKER_BOX
+    preview_slot: 22
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

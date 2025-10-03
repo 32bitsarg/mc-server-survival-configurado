@@ -1,0 +1,307 @@
+cooldown: 1382400
+one_time: false
+auto_armor: true
+permission_required: true
+clear_inventory: false
+save_original_items: true
+display:
+  default:
+    id: ENDER_PEARL
+    name: '&f&l● KIT &x&C&F&0&3&2&5&lLEYENDA'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  no_permission:
+    id: ENDER_PEARL
+    name: '&f&l● KIT &x&C&F&0&3&2&5&lLEYENDA'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: EXPERIENCE_BOTTLE
+      amount: 64
+    preview_slot: 3
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: AXOLOTL_BUCKET
+    preview_slot: 5
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Espada ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:fire_aspect: 2
+          minecraft:mending: 1
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_list": "HEAL,1,true,true,true;INCREASE_DAMAGE,1,true,true,true;DAMAGE_RESISTANCE,1,true,true,true"
+          }
+    preview_slot: 11
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Pico ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 1
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_list": "FAST_DIGGING,1,true,true,true"
+          }
+    preview_slot: 12
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Casco ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:protection: 6
+          minecraft:respiration: 6
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "HEAD;BODY",
+              "itemtag:effects_list": "NIGHT_VISION,0,true,true,true"
+          }
+    preview_slot: 13
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Hacha ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 1
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_list": "FAST_DIGGING,1,true,true,true"
+          }
+    preview_slot: 14
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Pala ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:efficiency: 5
+          minecraft:mending: 1
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_list": "FAST_DIGGING,1,true,true,true"
+          }
+    preview_slot: 15
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Arco ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:flame: 1
+          minecraft:infinity: 1
+          minecraft:mending: 1
+          minecraft:smite: 6
+          minecraft:unbreaking: 6
+    preview_slot: 20
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 16
+    preview_slot: 21
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Pechera ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:projectile_protection: 6
+          minecraft:protection: 6
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "CHEST;BODY",
+              "itemtag:effects_list": "INCREASE_DAMAGE,2,true,true,true;HEALTH_BOOST,7,true,true,true"
+          }
+    preview_slot: 22
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPECTRAL_ARROW
+      amount: 64
+    preview_slot: 23
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ARROW
+      amount: 64
+    preview_slot: 24
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TOTEM_OF_UNDYING
+    preview_slot: 29
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TOTEM_OF_UNDYING
+    preview_slot: 30
+  '15':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Pantalon ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:projectile_protection: 6
+          minecraft:protection: 6
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "LEGS;BODY",
+              "itemtag:effects_list": "DAMAGE_RESISTANCE,2,true,true,true;FIRE_RESISTANCE,0,true,true,true"
+          }
+    preview_slot: 31
+  '16':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: SHIELD
+        display-name: '{"text":"","extra":[{"text":"Escudo ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:protection: 6
+          minecraft:unbreaking: 6
+    preview_slot: 32
+  '17':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_PEARL
+      amount: 16
+    preview_slot: 33
+  '18':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_CARROT
+      amount: 32
+    preview_slot: 38
+  '19':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: COOKED_BEEF
+      amount: 32
+    preview_slot: 39
+  '20':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Botas ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"LEYENDA","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CF0325"}]}'
+        enchants:
+          minecraft:protection: 6
+          minecraft:thorns: 6
+          minecraft:unbreaking: 6
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "FEET;BODY",
+              "itemtag:effects_list": "SPEED,1,true,true,true"
+          }
+    preview_slot: 40
+  '21':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: LAVA_BUCKET
+    preview_slot: 41
+  '22':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: WATER_BUCKET
+    preview_slot: 42
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

@@ -1,0 +1,142 @@
+# Minecraft Server .gitignore
+
+# ===========================================
+# ARCHIVOS DEL SERVIDOR MINECRAFT
+# ===========================================
+
+
+# Logs del servidor
+logs/
+*.log
+*.log.gz
+
+
+
+# Archivos de datos de jugadores
+usercache.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+version_history.json
+
+
+# Archivos de caché
+cache/
+plugins/*/cache/
+plugins/*/data/
+
+# ===========================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ===========================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# ARCHIVOS DE JAVA
+# ===========================================
+
+# Archivos compilados
+*.class
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Archivos de configuración de IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ===========================================
+# ARCHIVOS TEMPORALES
+# ===========================================
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Archivos de backup
+*.backup
+*.bak
+*.old
+*.orig
+
+
+# ===========================================
+# ARCHIVOS DE DESARROLLO
+# ===========================================
+
+# Node.js (si usas herramientas de desarrollo)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (si usas scripts de Python)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===========================================
+# ARCHIVOS PERSONALES
+# ===========================================
+
+# Archivos de configuración personal
+config/personal/
+personal-config.yml
+my-settings.yml
+
+# Notas personales
+NOTAS.txt
+TODO.txt
+ideas.txt

@@ -1,0 +1,311 @@
+cooldown: 3600
+one_time: false
+auto_armor: false
+permission_required: true
+clear_inventory: false
+save_original_items: true
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_harming
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_harming
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPECTRAL_ARROW
+      amount: 64
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPECTRAL_ARROW
+      amount: 64
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPECTRAL_ARROW
+      amount: 64
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ARROW
+      amount: 64
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 64
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Arco ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#BBFB08"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C6FC31"},{"text":"Q","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#D2FC5A"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#DDFD84"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E8FEAD"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#F4FED6"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:flame: 10
+          minecraft:infinity: 10
+          minecraft:mending: 10
+          minecraft:power: 10
+          minecraft:punch: 5
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "HAND;OFF_HAND;BODY",
+              "itemtag:effects_list": "INCREASE_DAMAGE,2,true,true,true;DAMAGE_RESISTANCE,2,true,true,true;FIRE_RESISTANCE,0,true,true,true"
+          }
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:infested
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:weaving
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:weaving
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:weaving
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:oozing
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:oozing
+  '15':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:oozing
+  '16':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:infested
+  '17':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:infested
+  '18':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_weakness
+  '19':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_weakness
+  '20':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_weakness
+  '21':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_turtle_master
+  '22':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_turtle_master
+  '23':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_turtle_master
+  '24':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_poison
+  '25':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_poison
+  '26':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_poison
+  '27':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_harming
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+display:
+  default:
+    id: BOW
+    name: '&f&l● KIT &x&B&B&F&B&0&8&lA&x&C&6&F&C&3&1&lR&x&D&2&F&C&5&A&lQ&x&D&D&F&D&8&4&lU&x&E&8&F&E&A&D&lE&x&F&4&F&E&D&6&lR&x&F&F&F&F&F&F&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  no_permission:
+    id: BOW
+    name: '&f&l● &x&B&B&F&B&0&8&lA&x&C&6&F&C&3&1&lR&x&D&2&F&C&5&A&lQ&x&D&D&F&D&8&4&lU&x&E&8&F&E&A&D&lE&x&F&4&F&E&D&6&lR&x&F&F&F&F&F&F&lO'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS

@@ -1,0 +1,258 @@
+cooldown: 3600
+one_time: false
+auto_armor: true
+permission_required: true
+clear_inventory: false
+save_original_items: true
+display:
+  default:
+    id: ELYTRA
+    name: '&f&l● KIT &x&0&8&C&8&F&B&lE&x&2&3&C&E&F&B&lX&x&3&F&D&4&F&C&lP&x&5&A&D&A&F&C&lL&x&7&6&E&0&F&D&lO&x&9&1&E&7&F&D&lR&x&A&D&E&D&F&E&lA&x&C&8&F&3&F&E&lD&x&E&4&F&9&F&F&lO&x&F&F&F&F&F&F&lR'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  no_permission:
+    id: ELYTRA
+    name: '&f&l● &x&0&8&C&8&F&B&lE&x&2&3&C&E&F&B&lX&x&3&F&D&4&F&C&lP&x&5&A&D&A&F&C&lL&x&7&6&E&0&F&D&lO&x&9&1&E&7&F&D&lR&x&A&D&E&D&F&E&lA&x&C&8&F&3&F&E&lD&x&E&4&F&9&F&F&lO&x&F&F&F&F&F&F&lR'
+    amount: 1
+    lore:
+    - ''
+    - '&fᴀᴅǫᴜɪᴇʀᴇ ᴇꜱᴛᴇ ᴋɪᴛ ᴇɴ ɴᴜᴇꜱᴛʀᴀ ᴘᴀɢɪɴᴀ ᴡᴇʙ'
+    - '&fʏ ᴠᴜᴇʟᴠᴇᴛᴇ ᴍᴀꜱ ᴄʜᴇᴛᴀᴅᴏ ᴍᴀꜱ ʀᴀᴘɪᴅᴏ ʏ ᴘᴜᴇᴅᴀꜱ'
+    - '&fᴅᴇʀʀᴏᴛᴀʀ ᴍᴀꜱ ꜰᴀᴄɪʟ ᴀ ʟᴏꜱ ᴍᴏʙꜱ ʏ ᴀꜱᴇꜱɪɴᴏꜱ ǫᴜᴇ'
+    - '&fʜᴀʏ ᴘᴏʀ ᴀʜɪ...'
+    - ''
+    enchants:
+    - FIRE_ASPECT;2
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_invisibility
+    preview_slot: 11
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TNT
+      amount: 64
+    preview_slot: 12
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Casco ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08C8FB"},{"text":"X","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#23CEFB"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#3FD4FC"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#5ADAFC"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#76E0FD"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#91E7FD"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#ADEDFE"},{"text":"D","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C8F3FE"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E4F9FF"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "HEAD;BODY",
+              "itemtag:effects_list": "NIGHT_VISION,0,true,true,true"
+          }
+    preview_slot: 13
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TNT
+      amount: 64
+    preview_slot: 14
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:long_invisibility
+    preview_slot: 15
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_PEARL
+      amount: 16
+    preview_slot: 20
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 16
+    preview_slot: 21
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ELYTRA
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Elytras ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08C8FB"},{"text":"X","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#23CEFB"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#3FD4FC"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#5ADAFC"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#76E0FD"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#91E7FD"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#ADEDFE"},{"text":"D","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C8F3FE"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E4F9FF"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+    preview_slot: 22
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 64
+    preview_slot: 23
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_PEARL
+      amount: 16
+    preview_slot: 24
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: EXPERIENCE_BOTTLE
+      amount: 64
+    preview_slot: 29
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: FLINT_AND_STEEL
+    preview_slot: 30
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Pantalon ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08C8FB"},{"text":"X","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#23CEFB"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#3FD4FC"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#5ADAFC"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#76E0FD"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#91E7FD"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#ADEDFE"},{"text":"D","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C8F3FE"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E4F9FF"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "LEGS;BODY",
+              "itemtag:effects_list": "DAMAGE_RESISTANCE,1,true,true,true"
+          }
+    preview_slot: 31
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_CARROT
+      amount: 64
+    preview_slot: 32
+  '15':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_healing
+    preview_slot: 33
+  '16':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: FIREWORK_ROCKET
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: FIREWORK
+        firework-effects: []
+        power: 3
+    preview_slot: 38
+  '17':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: FIREWORK_ROCKET
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: FIREWORK
+        firework-effects: []
+        power: 3
+    preview_slot: 39
+  '18':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Botas ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"white"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#08C8FB"},{"text":"X","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#23CEFB"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#3FD4FC"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#5ADAFC"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#76E0FD"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#91E7FD"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#ADEDFE"},{"text":"D","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C8F3FE"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E4F9FF"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FFFFFF"}]}'
+        enchants:
+          minecraft:mending: 1
+          minecraft:protection: 5
+          minecraft:unbreaking: 5
+        PublicBukkitValues: |-
+          {
+              "itemtag:effects_equips": "FEET;BODY",
+              "itemtag:effects_list": "SPEED,0,true,true,true"
+          }
+    preview_slot: 40
+  '19':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_healing
+    preview_slot: 41
+  '20':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_healing
+    preview_slot: 42
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

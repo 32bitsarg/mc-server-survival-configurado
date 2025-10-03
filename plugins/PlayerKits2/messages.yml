@@ -1,0 +1,49 @@
+prefix: '&7&l[&b&l#AA00FF&lK#BF40FF&lI#D580FF&lT#EABFFF&lS#FFFFFF&l&7&l] '
+kitDoesNotExists: '&cEl kit &7%kit% &cno existe.'
+kitNoPermissions: '&cNo tienes permisos para eso.'
+noSpaceError: '&cNo tienes suficiente espacio en tu inventario.'
+commandReload: '&aConfig recargada.'
+commandGiveError: '&cNecesitas usar: &7/kit give <kit> <jugador>'
+commandGiveError2: '&cHa ocurrido un error al dar el kit: &7%error%'
+commandGiveCorrect: '&aEl kit &7%kit% &afue dado a &e%player%&a!'
+commandClaimError: '&cNecesitas usar: &7/kit claim <kit>'
+commandCreateError: '&cNecesitas usar: &7/kit create <nombre> (opcional)original/configurable'
+commandDeleteError: '&cNecesitas usar: &7/kit delete <nombre>'
+commandResetError: '&cNecesitas usar: &7/kit reset <kit> <jugador>'
+commandEditError: '&cNecesitas usar: &7/kit edit <kit>'
+commandPreviewError: '&cNecesitas usar: &7/kit preview <kit>'
+commandOpenError: '&cNecesitas usar: &7/kit open <inventario> <jugador>'
+commandDoesNotExists: '&cEse comando no existe.'
+playerNotOnline: '&cEl jugador &7%player% &cno esta online.'
+oneTimeError: '&cSolo podias reclamar este kit una vez, ya lo hiciste !.'
+cooldownError: '&cDebes esperar &7%time% &cpara reclamar este kit denuevo.'
+kitReceived: '&aHas recibido en kit &7%kit%&a.'
+kitAlreadyExists: '&cEl kit &7%kit% &cya existe en la config.'
+inventoryEmpty: '&cNecesitas minimo 1 item en tu inventario para crear un kit.'
+kitCreated: '&aEl kit &7%kit% &ase ha creado correctamente.'
+kitNotAddedToInventory: '&eNo fue posible agregar automáticamente el kit al inventario.
+  No queda más espacio.'
+kitAddedToInventory: '&eItem del kit añadido a &7%inventory% &einventario predeterminado
+  en el slot &7%slot%&e!'
+noPermissions: '&cNo tienes permiso para hacer eso.'
+kitDeleted: '&aEl kit &7%kit% &aha sido eliminado correctamente.'
+playerDataNotFound: '&cNo se encontraron datos de el jugador &7%player%&c.'
+kitResetCorrect: '&aEl kit &7%kit% &ase reinicio para &7%player%&a!'
+cantPreviewError: '&cNo puedes usar la vista previa en este kit.'
+requirementsMessageStatusSymbolTrue: '&a✔'
+requirementsMessageStatusSymbolFalse: '&c✖'
+requirementsError: '&cNo tienes los requisitos necesarios para ese kit!'
+seconds: s
+minutes: m
+hours: h
+days: d
+cooldownPlaceholderReady: '&a&lListo!'
+pluginCriticalErrors: '&cEl plugin detecto algunos errores. Checalo usando &7/kit
+  verify'
+kitPreviewDisabled: '&cLa vista previa esta deshabilitada.'
+inventoryNotExists: '&cEse inventario no existe.'
+kitResetCorrectAll: '&aKit &7%kit% &areset for &7all players&a!'
+onlyPlayerCommand: '&cOnly a player can use this command.'
+commandPreviewOtherCorrect: '&aPreviewing kit &7%kit% &ato &e%player%&a.'
+
+

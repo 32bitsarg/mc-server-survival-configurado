@@ -1,0 +1,37 @@
+@echo off
+title Servidor de Minecraft
+echo ========================================
+echo    INICIANDO SERVIDOR DE MINECRAFT
+echo ========================================
+echo.
+echo Configurando servidor...
+echo.
+
+REM Cambiar al directorio del servidor
+cd /d "C:\Users\Chino\Desktop\Servidores\Minecraft"
+
+REM Verificar que el archivo server.jar existe
+if not exist "server.jar" (
+    echo ERROR: No se encontro el archivo server.jar
+    echo Verifica que el archivo este en el directorio correcto
+    pause
+    exit /b 1
+)
+
+echo Iniciando servidor con GUI...
+echo.
+echo Para detener el servidor, escribe 'stop' en la consola
+echo o cierra esta ventana
+echo.
+echo ========================================
+echo.
+
+REM Ejecutar el servidor con GUI
+java -Xmx2G -Xms1G -jar server.jar nogui
+
+REM Pausar al finalizar para ver cualquier mensaje de error
+echo.
+echo ========================================
+echo El servidor se ha detenido
+echo ========================================
+pause
